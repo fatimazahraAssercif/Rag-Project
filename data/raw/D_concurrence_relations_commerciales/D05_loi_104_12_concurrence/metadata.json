@@ -1,0 +1,50 @@
+{
+  "document_id": "D05",
+  "title": "Loi n° 104-12 relative à la liberté des prix et de la concurrence",
+  "document_type": "loi",
+  "law_number": "104-12",
+  "jurisdiction": "Maroc",
+  "language": "fr",
+  "legal_domain": "concurrence_et_relations_commerciales",
+  "keywords": [
+    "liberté des prix",
+    "concurrence",
+    "pratiques anticoncurrentielles",
+    "concentration économique",
+    "sanctions"
+  ],
+  "promulgation": {
+    "dahir_number": "1-14-116",
+    "date": "2014-06-30"
+  },
+  "publication": {
+    "bulletin_officiel_number": "6280",
+    "date": "2014-08-07",
+    "page": 3731,
+    "page_range": null
+  },
+  "version": {
+    "kind": "original_not_consolidated",
+    "as_of": null,
+    "incorporated_laws": null,
+    "notes": null
+  },
+  "target_text": null,
+  "pdf": {
+    "file_name": "D05_loi_104_12.pdf",
+    "relative_path": "data/raw/D_concurrence_relations_commerciales/D05_loi_104_12_concurrence/D05_loi_104_12.pdf",
+    "mime_type": "application/pdf",
+    "page_count": 56,
+    "file_size_bytes": 1159947,
+    "sha256": "3dd84197e56ba2d4073fa5cd2999efc026564377df1b950d29274004c9fdd8c8",
+    "text_layer": true,
+    "source_format": "ocr_pdf",
+    "coverage": {
+      "status": "complete",
+      "scope": "source_document",
+      "notes": "Le texte se termine par l'article 111 à la page PDF 55; la page PDF 56 contient la table des matières."
+    },
+    "quality_notes": [],
+    "extracted_from": null
+  }
+}

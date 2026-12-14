@@ -1,0 +1,50 @@
+{
+  "document_id": "D03",
+  "title": "Loi n° 5-96 sur la société en nom collectif, la société en commandite simple, la société en commandite par actions, la société à responsabilité limitée et la société en participation",
+  "document_type": "loi",
+  "law_number": "5-96",
+  "jurisdiction": "Maroc",
+  "language": "fr",
+  "legal_domain": "droit_des_societes",
+  "keywords": [
+    "société en nom collectif",
+    "société en commandite simple",
+    "société en commandite par actions",
+    "société à responsabilité limitée",
+    "société en participation"
+  ],
+  "promulgation": {
+    "dahir_number": "1-97-49",
+    "date": "1997-02-13"
+  },
+  "publication": {
+    "bulletin_officiel_number": "4478",
+    "date": "1997-05-01",
+    "page": 482,
+    "page_range": null
+  },
+  "version": {
+    "kind": "original_not_consolidated",
+    "as_of": null,
+    "incorporated_laws": null,
+    "notes": null
+  },
+  "target_text": null,
+  "pdf": {
+    "file_name": "D03_loi_5_96.pdf",
+    "relative_path": "data/raw/B_droit_des_societes/D03_loi_5_96_societes_commerciales/D03_loi_5_96.pdf",
+    "mime_type": "application/pdf",
+    "page_count": 29,
+    "file_size_bytes": 107977,
+    "sha256": "1f9069f7cbf975a82a601417e7cf536b30ba3ae2355add5e5c81c0a3c1cb5e19",
+    "text_layer": true,
+    "source_format": null,
+    "coverage": {
+      "status": "complete",
+      "scope": "source_document",
+      "notes": "Le texte se termine par l'article 131 à la page PDF 29."
+    },
+    "quality_notes": [],
+    "extracted_from": null
+  }
+}

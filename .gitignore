@@ -1,0 +1,21 @@
+# Environnements Python
+.venv/
+.venv-retrieval/
+.venv-python315/
+
+# Modèles téléchargés et caches
+.cache/
+
+# Fichiers temporaires
+tmp/
+__pycache__/
+*.py[cod]
+
+# Fichiers macOS
+.DS_Store
+
+# Fichiers VS Code locaux
+.vscode/
+
+# Sauvegardes locales
+data/metadata_backups/

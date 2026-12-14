@@ -1,0 +1,95 @@
+{
+  "document_id": "D07",
+  "title": "Bulletin officiel n° 6506 du 6 octobre 2016 - extrait des pages 1506-1507",
+  "document_type": "extrait_bulletin_officiel",
+  "law_number": null,
+  "jurisdiction": "Maroc",
+  "language": "fr",
+  "legal_domain": "concurrence_et_relations_commerciales",
+  "keywords": [
+    "délais de paiement",
+    "indemnité de retard",
+    "transactions commerciales",
+    "médiation",
+    "observatoire des délais de paiement"
+  ],
+  "promulgation": null,
+  "publication": {
+    "bulletin_officiel_number": "6506",
+    "date": "2016-10-06",
+    "page": null,
+    "page_range": {
+      "start": 1506,
+      "end": 1507
+    }
+  },
+  "version": {
+    "kind": "official_publication_excerpt",
+    "as_of": null,
+    "incorporated_laws": null,
+    "notes": null
+  },
+  "target_text": {
+    "title": "Loi n° 49-15 modifiant et complétant la loi n° 15-95 formant Code de commerce et édictant des dispositions particulières relatives aux délais de paiement",
+    "document_type": "loi_modificative",
+    "law_number": "49-15",
+    "promulgation": {
+      "dahir_number": "1-16-128",
+      "date": "2016-08-25"
+    },
+    "publication": {
+      "bulletin_officiel_number": "6506",
+      "date": "2016-10-06",
+      "page": null,
+      "page_range": {
+        "start": 1506,
+        "end": 1507
+      }
+    },
+    "incorporated_scope": null,
+    "article_range": {
+      "start": 1,
+      "end": 6
+    },
+    "pdf_page_range": {
+      "start": 1,
+      "end": 2
+    },
+    "coverage": {
+      "status": "complete",
+      "scope": "target_text",
+      "notes": "La loi n° 49-15 est complète dans l'extrait; la colonne droite de la page PDF 2 commence la loi n° 59-13, hors texte cible."
+    }
+  },
+  "pdf": {
+    "file_name": "D07_loi_49_15.pdf",
+    "relative_path": "data/raw/D_concurrence_relations_commerciales/D07_loi_49_15_delais_paiement/D07_loi_49_15.pdf",
+    "mime_type": "application/pdf",
+    "page_count": 2,
+    "file_size_bytes": 139423,
+    "sha256": "191ca1838fce47060c059827a3fbf76ba12bd911dce6b37974a57b1a35b8db1a",
+    "text_layer": false,
+    "source_format": "image_scan_pdf",
+    "coverage": {
+      "status": "complete",
+      "scope": "target_text",
+      "notes": "Le fichier courant est un extrait de deux pages, pas le Bulletin officiel complet; il contient l'intégralité du texte cible."
+    },
+    "quality_notes": [
+      "La page PDF 2 contient aussi le début de la loi n° 59-13 dans sa colonne droite."
+    ],
+    "extracted_from": {
+      "title": "Bulletin officiel n° 6506 du 6 octobre 2016",
+      "document_type": "bulletin_officiel",
+      "page_count": 141,
+      "target_pdf_page_range": {
+        "start": 42,
+        "end": 43
+      },
+      "official_page_range": {
+        "start": 1506,
+        "end": 1507
+      }
+    }
+  }
+}

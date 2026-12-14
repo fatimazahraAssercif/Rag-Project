@@ -1,0 +1,55 @@
+{
+  "document_id": "D02",
+  "title": "Loi n° 17-95 relative aux sociétés anonymes",
+  "document_type": "loi_consolidee",
+  "law_number": "17-95",
+  "jurisdiction": "Maroc",
+  "language": "fr",
+  "legal_domain": "droit_des_societes",
+  "keywords": [
+    "société anonyme",
+    "actionnaires",
+    "capital social",
+    "gouvernance",
+    "valeurs mobilières"
+  ],
+  "promulgation": {
+    "dahir_number": "1-96-124",
+    "date": "1996-08-30"
+  },
+  "publication": {
+    "bulletin_officiel_number": "4422",
+    "date": "1996-10-17",
+    "page": 661,
+    "page_range": null
+  },
+  "version": {
+    "kind": "modified_and_completed",
+    "as_of": "2016-01-21",
+    "incorporated_laws": [
+      "81-99",
+      "23-01",
+      "20-05",
+      "78-12"
+    ],
+    "notes": null
+  },
+  "target_text": null,
+  "pdf": {
+    "file_name": "D02_loi_17_95_SA.pdf",
+    "relative_path": "data/raw/B_droit_des_societes/D02_loi_17_95_SA/D02_loi_17_95_SA.pdf",
+    "mime_type": "application/pdf",
+    "page_count": 150,
+    "file_size_bytes": 1182969,
+    "sha256": "366ce8efb56e967f2f460f12168a5c746fd83f222caac4a83c5d45541ddb13e9",
+    "text_layer": true,
+    "source_format": null,
+    "coverage": {
+      "status": "complete",
+      "scope": "source_document",
+      "notes": "Le texte se termine par l'article 454 à la page PDF 150."
+    },
+    "quality_notes": [],
+    "extracted_from": null
+  }
+}

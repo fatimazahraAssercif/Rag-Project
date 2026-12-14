@@ -1,0 +1,51 @@
+{
+  "document_id": "D01",
+  "title": "Loi n° 15-95 formant Code de commerce",
+  "document_type": "code_consolide",
+  "law_number": "15-95",
+  "jurisdiction": "Maroc",
+  "language": "fr",
+  "legal_domain": "droit_commercial_general",
+  "keywords": [
+    "commerçant",
+    "actes de commerce",
+    "fonds de commerce",
+    "contrats commerciaux",
+    "effets de commerce",
+    "difficultés de l'entreprise"
+  ],
+  "promulgation": {
+    "dahir_number": "1-96-83",
+    "date": "1996-08-01"
+  },
+  "publication": {
+    "bulletin_officiel_number": "4418",
+    "date": "1996-10-03",
+    "page": 568,
+    "page_range": null
+  },
+  "version": {
+    "kind": "consolidated",
+    "as_of": "2019-12-19",
+    "incorporated_laws": null,
+    "notes": null
+  },
+  "target_text": null,
+  "pdf": {
+    "file_name": "Code de commerce.pdf",
+    "relative_path": "data/raw/A_droit_commercial_general/D01_code_commerce/Code de commerce.pdf",
+    "mime_type": "application/pdf",
+    "page_count": 265,
+    "file_size_bytes": 1646228,
+    "sha256": "2122e76f8757e608e807a358006bcf4618ed44a96ab03d90ebe1ef49288e536c",
+    "text_layer": true,
+    "source_format": null,
+    "coverage": {
+      "status": "complete",
+      "scope": "source_document",
+      "notes": "Le texte atteint l'article 798 à la page PDF 259; les pages PDF 260 à 264 contiennent la table des matières et la page PDF 265 est blanche."
+    },
+    "quality_notes": [],
+    "extracted_from": null
+  }
+}

@@ -1,0 +1,6 @@
+# Environnement dédié à l'indexation et à la recherche BM25 + E5.
+# Python 3.11 est utilisé pour conserver la compatibilité PyTorch sur macOS Intel.
+numpy==1.26.4
+torch==2.2.2
+transformers==4.48.3
+sentence-transformers==3.4.1

@@ -1,0 +1,53 @@
+{
+  "document_id": "D06",
+  "title": "Loi n° 31-08 édictant des mesures de protection du consommateur",
+  "document_type": "loi",
+  "law_number": "31-08",
+  "jurisdiction": "Maroc",
+  "language": "fr",
+  "legal_domain": "concurrence_et_relations_commerciales",
+  "keywords": [
+    "protection du consommateur",
+    "information du consommateur",
+    "clauses abusives",
+    "vente à distance",
+    "crédit à la consommation",
+    "associations de consommateurs"
+  ],
+  "promulgation": {
+    "dahir_number": "1-11-03",
+    "date": "2011-02-18"
+  },
+  "publication": {
+    "bulletin_officiel_number": "5932",
+    "date": "2011-04-07",
+    "page": 347,
+    "page_range": null
+  },
+  "version": {
+    "kind": "annotated_not_consolidated",
+    "as_of": null,
+    "incorporated_laws": null,
+    "notes": null
+  },
+  "target_text": null,
+  "pdf": {
+    "file_name": "D06_loi_31_08.pdf",
+    "relative_path": "data/raw/D_concurrence_relations_commerciales/D06_loi_31_08_consommateur/D06_loi_31_08.pdf",
+    "mime_type": "application/pdf",
+    "page_count": 78,
+    "file_size_bytes": 1082902,
+    "sha256": "179a770eb94bae3c099f21eca252d23d2e1a3939a9a982d746c7b9987342ee7c",
+    "text_layer": true,
+    "source_format": "ocr_pdf",
+    "coverage": {
+      "status": "complete",
+      "scope": "source_document",
+      "notes": "Le corps de la loi commence à la page PDF 3 et atteint l'article 206 à la page PDF 76; les pages PDF 77 et 78 contiennent la table des matières."
+    },
+    "quality_notes": [
+      "La page PDF 2 est quasi vide; cela n'affecte pas la complétude du document."
+    ],
+    "extracted_from": null
+  }
+}

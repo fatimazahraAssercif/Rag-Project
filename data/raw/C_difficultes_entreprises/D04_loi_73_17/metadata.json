@@ -1,0 +1,78 @@
+{
+  "document_id": "D04",
+  "title": "Loi n° 15-95 formant Code de commerce",
+  "document_type": "code_consolide",
+  "law_number": "15-95",
+  "jurisdiction": "Maroc",
+  "language": "fr",
+  "legal_domain": "difficultes_des_entreprises",
+  "keywords": [
+    "prévention",
+    "sauvegarde",
+    "redressement judiciaire",
+    "liquidation judiciaire",
+    "procédures transfrontalières"
+  ],
+  "promulgation": {
+    "dahir_number": "1-96-83",
+    "date": "1996-08-01"
+  },
+  "publication": {
+    "bulletin_officiel_number": "4418",
+    "date": "1996-10-03",
+    "page": 568,
+    "page_range": null
+  },
+  "version": {
+    "kind": "consolidated",
+    "as_of": "2019-12-19",
+    "incorporated_laws": null,
+    "notes": null
+  },
+  "target_text": {
+    "title": "Loi n° 73-17 abrogeant et remplaçant le livre V de la loi n° 15-95 formant Code de commerce relatif aux difficultés de l'entreprise",
+    "document_type": "loi_modificative_incorporee",
+    "law_number": "73-17",
+    "promulgation": {
+      "dahir_number": "1-18-26",
+      "date": "2018-04-19"
+    },
+    "publication": {
+      "bulletin_officiel_number": "6732",
+      "date": "2018-12-06",
+      "page": 1879,
+      "page_range": null
+    },
+    "incorporated_scope": "Livre V - Les procédures des difficultés de l'entreprise",
+    "article_range": {
+      "start": 545,
+      "end": 794
+    },
+    "pdf_page_range": {
+      "start": 178,
+      "end": 260
+    },
+    "coverage": {
+      "status": "complete",
+      "scope": "target_text",
+      "notes": "Le Livre V commence par l'article 545 à la page PDF 178 et se termine par l'article 794 à la page PDF 260."
+    }
+  },
+  "pdf": {
+    "file_name": "D04_loi_73_17.pdf",
+    "relative_path": "data/raw/C_difficultes_entreprises/D04_loi_73_17/D04_loi_73_17.pdf",
+    "mime_type": "application/pdf",
+    "page_count": 262,
+    "file_size_bytes": 1065610,
+    "sha256": "e02151d1b3d585a8ed888dca187172d1c8fc682f02c4537131f2b95c3cde1696",
+    "text_layer": true,
+    "source_format": null,
+    "coverage": {
+      "status": "complete",
+      "scope": "source_document_and_target_text",
+      "notes": "Le Code atteint l'article 798 à la page PDF 262; le texte cible couvre intégralement les articles 545 à 794."
+    },
+    "quality_notes": [],
+    "extracted_from": null
+  }
+}

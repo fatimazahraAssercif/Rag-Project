@@ -1,0 +1,9 @@
+doc_id,main_articles,inserted_articles,chunks,split_articles,preamble_chunks,min_body_tokens,avg_body_tokens,max_body_tokens,normalized_article_headings,ignored_article_candidates,numeric_artifacts_removed,abrogated_empty_articles,warnings
+D01,798,41,881,33,0,10,86.9,250,38,4,0,25,38 en-tête(s) avec appel de note collé normalisé(s). | 4 faux en-tête(s) 'Article' de notes/références ignoré(s). | 25 article(s) vide(s) identifié(s) comme abrogé(s) et enrichi(s) par leur note source.
+D02,454,17,510,38,1,8,103.0,250,0,0,0,0,
+D03,131,0,139,8,0,13,98.4,249,0,0,0,0,Pages non indexables exclues : 1.
+D04,250,0,261,10,0,12,90.5,250,0,0,0,0,
+D05,111,0,161,29,1,10,121.3,250,0,34,1,0,"Pages non indexables exclues : 1, 56. | 34 faux en-tête(s) 'Article' de notes/références ignoré(s). | 1 artefact(s) numérique(s) isolé(s) exclu(s)."
+D06,206,0,234,17,1,7,103.5,250,1,22,1,0,"Pages non indexables exclues : 1, 2, 77, 78. | 1 en-tête(s) avec appel de note collé normalisé(s). | 22 faux en-tête(s) 'Article' de notes/références ignoré(s). | 1 artefact(s) numérique(s) isolé(s) exclu(s)."
+D07,6,0,9,1,1,76,156.7,249,0,0,0,0,
+D08,27,0,39,7,1,18,121.4,250,0,7,0,0,Pages non indexables exclues : 1. | 7 faux en-tête(s) 'Article' de notes/références ignoré(s).
